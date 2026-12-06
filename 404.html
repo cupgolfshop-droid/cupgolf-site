@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cup Golf Shop</title>
+<meta name="robots" content="noindex">
+<script>
+  // Old Shopify links (products, collections, cart, QR codes) land here. Send them to the new site.
+  var p = location.pathname.toLowerCase();
+  var dest = /\/(products|collections|cart|checkout|shop)/.test(p) ? '/#shop' : '/';
+  location.replace(dest);
+</script>
+<meta http-equiv="refresh" content="0; url=/">
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<p>Taking you to <a href="/">Cup Golf</a>&hellip;</p>
+</body>
+</html>
