@@ -10,6 +10,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+.htp .lead{max-width:620px;margin:0 auto 30px;opacity:.9}
+.htp .group{margin:0 auto 18px}
+.htp .group h2{color:var(--yellow);font-weight:900;font-size:42px;line-height:1.1;letter-spacing:3px;margin:0 0 6px}
+.htp .group p{font-size:15px;opacity:.85;margin:0}
+.htp .rulecard img{border:4px solid var(--yellow);border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.htp .or{display:flex;justify-content:center;margin:38px auto}
+.htp .or::before,.htp .or::after{display:none}
+.htp .or span{width:84px;height:84px;line-height:84px;border-radius:50%;background:var(--yellow);color:var(--green-dark);font-weight:900;font-size:32px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.htp .divider{max-width:590px;height:4px;background:var(--yellow);border-radius:4px;margin:64px auto 34px}
+.htp .own{margin:48px auto 10px;padding:34px 26px;border:3px dashed var(--yellow);border-radius:18px;background:rgba(255,255,255,.06)}
+.htp .own h2{font-size:34px;font-weight:900;letter-spacing:-.5px}
+.htp .own p{font-size:18px;line-height:1.55}
+.htp .own .tag{display:inline-block;background:var(--yellow);color:var(--green-dark);font-weight:800;font-size:16px;padding:4px 12px}
+@media (max-width:600px){.htp .group h2{font-size:32px}.htp .own h2{font-size:26px}}
+</style>
 </head>
 <body>
 
@@ -29,10 +45,15 @@
 
 <section class="htp">
   <h1>HOW TO PLAY</h1>
-  <p class="lead">Three ways to play. One cup. Pick your game.</p>
+  <p class="lead">Two games for the course, one for the party. Or make up your own as you go.</p>
+
+  <div class="group">
+    <h2>ON THE COURSE</h2>
+    <p>Games 1 &amp; 2 &middot; Play these during your round of golf</p>
+  </div>
 
   <!-- GAME 1 -->
-  <div class="pill">Game 1 · Beers turn Birdies into Bogeys</div>
+  <div class="pill">Game 1</div>
   <div class="rulecard">
     <img src="images/birdies-into-bogeys-rules.png" alt="Beers turn Birdies into Bogeys rules card">
     <details>
@@ -60,9 +81,9 @@
   <div class="or"><span>OR</span></div>
 
   <!-- GAME 2 -->
-  <div class="pill">Game 2 · On the Course</div>
+  <div class="pill">Game 2</div>
   <div class="rulecard">
-    <img src="images/course-rules.png" alt="On The Course rules card" loading="lazy">
+    <img src="images/course-rules-v2.png" alt="On The Course rules card" loading="lazy">
     <details>
       <summary>Read the On The Course rules as text</summary>
       <div class="ruletext">
@@ -84,10 +105,15 @@
     </details>
   </div>
 
-  <div class="or"><span>OR</span></div>
+  <div class="divider"></div>
+
+  <div class="group">
+    <h2>AT THE PARTY</h2>
+    <p>Game 3 &middot; No clubs needed. The pub, the backyard or the beach</p>
+  </div>
 
   <!-- GAME 3 -->
-  <div class="pill">Game 3 · For the Party</div>
+  <div class="pill">Game 3</div>
   <div class="rulecard">
     <img src="images/party-rules.png" alt="For the Party rules card" loading="lazy">
     <details>
